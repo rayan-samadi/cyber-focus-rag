@@ -1,3 +1,6 @@
+# Disclaimer
+This content is for lawful, educational, and defensive purposes only; do not use these techniques to access systems without explicit permission.
+
 # Security Knowledge Assistant
 
 A security-focused Retrieval-Augmented Generation (RAG) system for searching trusted cybersecurity and technical documentation and producing evidence-grounded answers.
